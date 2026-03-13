@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>resource/icon_folder.png</file>
+        <file>resource/icon_1.png</file>
+        <file>resource/icon_mpr.png</file>
+        <file>resource/icon_reset.png</file>
+        <file>resource/icon_reslice.png</file>
+        <file>resource/icon_row22.png</file>
+        <file>resource/icon_row33.png</file>
+        <file>resource/icon_close.png</file>
+        <file>resource/icon_prostate.png</file>
+        <file>resource/seg_img.png</file>
+        <file>resource/segmentation/axial.png</file>
+        <file>resource/segmentation/coronal.png</file>
+        <file>resource/segmentation/sagittal.png</file>
+        <file>resource/segmentation/update.png</file>
+    </qresource>
+</RCC>

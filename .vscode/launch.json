@@ -1,0 +1,35 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "(Windows) 启动",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/bin/Debug/ProstateVision.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${fileDirname}",
+            "environment": [],
+            "console": "externalTerminal",
+            "visualizerFile": "c:\\Users\\86130\\AppData\\Roaming\\Code\\User\\workspaceStorage\\99a41e0ae2a7c69ea75df1e1a912a485\\tonka3000.qtvsctools\\qt.natvis.xml"
+        },
+        {
+            "name": "QtBuild",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${command:cmake.launchTargetPath}",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceRoot}",
+            "environment": [
+                {
+                    "name": "PATH",
+                    "value": "d:/Qt/5.15.2/msvc2019_64/bin"
+                }
+            ],
+            "console": "integratedTerminal",
+            "visualizerFile": "c:\\Users\\86130\\AppData\\Roaming\\Code\\User\\workspaceStorage\\99a41e0ae2a7c69ea75df1e1a912a485\\tonka3000.qtvsctools\\qt.natvis.xml"
+        }
+    ]
+}

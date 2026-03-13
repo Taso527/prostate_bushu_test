@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QHBoxLayout" name="horizontalLayout_2"/>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>26</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuFile">
+    <property name="title">
+     <string>File</string>
+    </property>
+    <addaction name="actionOpenFolder"/>
+   </widget>
+   <widget class="QMenu" name="menuLayout">
+    <property name="title">
+     <string>Layout</string>
+    </property>
+    <addaction name="actionRow22"/>
+    <addaction name="actionRow33"/>
+   </widget>
+   <addaction name="menuFile"/>
+   <addaction name="menuLayout"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <widget class="QToolBar" name="toolBar">
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>LeftToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+	  
+<!-- 工具栏-->
+   <addaction name="actionOpenFolder"/>
+   <addaction name="actionMPR"/>
+   <addaction name="actionProstate"/>
+     <!--  <addaction name="actionShowImage"/> --> 
+   <addaction name="actionShowTripleImage"/>
+   <addaction name="actionCloseAllPatients"/>
+     
+  </widget>
+  <action name="actionOpenFolder">
+   <property name="icon">
+    <iconset resource="../resource.qrc">
+     <normaloff>:/resource/icon_folder.png</normaloff>:/resource/icon_folder.png</iconset>
+   </property>
+   <property name="text">
+    <string>Open folder</string>
+   </property>
+  </action>
+  <action name="actionOne">
+   <property name="icon">
+    <iconset resource="../resource.qrc">
+     <normaloff>:/resource/icon_1.png</normaloff>:/resource/icon_1.png</iconset>
+   </property>
+   <property name="text">
+    <string>One</string>
+   </property>
+  </action>
+  <action name="actionRow22">
+   <property name="icon">
+    <iconset resource="../resource.qrc">
+     <normaloff>:/resource/icon_row22.png</normaloff>:/resource/icon_row22.png</iconset>
+   </property>
+   <property name="text">
+    <string>Two on top and two on bottom</string>
+   </property>
+  </action>
+  <action name="actionRow33">
+   <property name="icon">
+    <iconset resource="../resource.qrc">
+     <normaloff>:/resource/icon_row33.png</normaloff>:/resource/icon_row33.png</iconset>
+   </property>
+   <property name="text">
+    <string>Three on top and Three on bottom</string>
+   </property>
+  </action>
+  <action name="actionMPR">
+   <property name="icon">
+    <iconset resource="../resource.qrc">
+     <normaloff>:/resource/icon_mpr.png</normaloff>:/resource/icon_mpr.png</iconset>
+   </property>
+   <property name="text">
+    <string>MPR</string>
+   </property>
+  </action>
+  <action name="actionCloseAllPatients">
+   <property name="icon">
+    <iconset resource="../resource.qrc">
+     <normaloff>:/resource/icon_close.png</normaloff>:/resource/icon_close.png</iconset>
+   </property>
+   <property name="text">
+    <string>CloseAllPatients</string>
+   </property>
+  </action>
+  <action name="actionProstate">
+   <property name="icon">
+    <iconset resource="../resource.qrc">
+     <normaloff>:/resource/icon_prostate.png</normaloff>:/resource/icon_prostate.png</iconset>
+   </property>
+   <property name="text">
+    <string>Prostate</string>
+   </property>
+  </action>
+	<!--12.30一键化-->
+	<action name="actionShowImage">
+		<property name="icon">
+			<iconset resource="../resource.qrc">
+				<normaloff>:/resource/seg_img.png</normaloff>:/resource/seg_img.png
+			</iconset>
+		</property>
+		<property name="text">
+			<string>segmentation</string>
+		</property>
+	</action>
+<!-- 12.30三张图片-->
+	 <action name="actionShowTripleImage">
+		 <property name="icon">
+			 <iconset resource="../resource.qrc">
+				 <normaloff>:/resource/seg_img.png</normaloff>:/resource/seg_img.png
+			 </iconset>
+		 </property>
+		 <property name="text">
+			 <string>segmentation viewer</string>
+		 </property>
+	 </action>
+	 
+ </widget>
+ <resources>
+  <include location="../resource.qrc"/>
+ </resources>
+ <connections/>
+
+	
+</ui>

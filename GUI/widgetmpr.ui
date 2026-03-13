@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+	<class>WidgetMPR</class>
+	<widget class="QWidget" name="WidgetMPR">
+		<property name="windowTitle">
+			<string>MPR</string>
+		</property>
+		<layout class="QVBoxLayout" name="verticalLayout">
+			<property name="spacing">
+				<number>0</number>
+			</property>
+			<property name="margin">
+				<number>0</number>
+			</property>
+		</layout>
+	</widget>
+	<customwidgets/>
+	<resources/>
+	<connections/>
+</ui>
